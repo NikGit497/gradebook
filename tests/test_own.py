@@ -10,7 +10,7 @@ def make_book():
     book = GradeBook()
     book.add_student("1", "Иван Петров", "ИС-21")
     book.add_student("2", "Анна Смирнова", "ИС-21")
-    book.add_student("3", "Иван Петров", "ИС-22")  # тёзка, другой ID
+    book.add_student("3", "Иван Петров", "ИС-22") 
     for g in (5, 4, 5):
         book.add_grade("1", g)
     for g in (2, 5):
